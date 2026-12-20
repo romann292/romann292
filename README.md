@@ -15,7 +15,7 @@
 
 ## 🌐 Socials
 
-[![Email](https://img.shields.io/badge/Email-romanfatima087%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:romanfatima087@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:romanfatima087@gmail.com) &nbsp; **romanfatima087@gmail.com**
 
 ## 💻 Tech Stack
 
